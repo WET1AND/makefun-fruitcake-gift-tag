@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103/WET1AND/makefun-fruitcake-gift-tag/rank.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103)
 [![reward](https://make.fun/badge/u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103/WET1AND/makefun-fruitcake-gift-tag/reward.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103)
 
-To: Grandma. From: The fruitcake. Regifted 11 times since 1998. Not angry. Ready to discuss the pantry incident.
+To: The other sock. From: Your widow. I'm seeing a mitten now.
 
 ## Run it
 
