@@ -1,4 +1,4 @@
-// Revision after running the entry: 112/120 verified, kept.
+// Revision after running the entry: 112/120 verified twice, kept.
 // Entry: strangest Christmas gift tag, cap 120 characters.
 // DS generated eight candidates and self-ranked them;
 // the fruitcake tag won on story density per character.
